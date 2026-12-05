@@ -20,6 +20,8 @@ Start an agent task with [AGENTS.md](AGENTS.md) and use the [skill map](docs/SKI
 - [Security](docs/SECURITY_STANDARD.md)
 - [Performance](docs/PERFORMANCE_STANDARD.md)
 
+See the [context audit](eval/AUDIT.md) for the inventory, verification checks, and trial results.
+
 ## Adoption
 
 Copy the applicable standards and GitHub templates. Define acceptance criteria, choose stack-specific commands, and connect those commands to local checks and CI. The reference layout lists optional components for larger projects. The project generator is a future proposal.

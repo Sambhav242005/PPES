@@ -24,6 +24,7 @@ Use this map to choose the smallest set of workflows and references needed for a
 | [Cloudflare `security-audit`](https://github.com/cloudflare/security-audit-skill/blob/main/skills/security-audit/SKILL.md) | Review authorized source code or configuration for defensive security issues. Use the source-review guidance for authentication, authorization, trust boundaries, secrets, and unsafe defaults. | Prioritized findings with source locations, impact, remediation, and defensive verification |
 | [`diagram-design`](https://github.com/cathrynlavery/diagram-design) | Create a reviewable architecture, data-flow, sequence, or state diagram when the relationships matter. Use the installed variant that matches the requested output. | Diagram source or rendered artifact checked against the current architecture, contracts, and behavior |
 | [`babysit-pr`](https://www.skills.sh/openai/codex/babysit-pr) | When asked to monitor an open PR, follow review feedback, CI, and mergeability until the PR closes, merges, or needs user input. Apply fixes and retries within the requested scope. | Final PR state or blocker, with relevant check results and pending review items |
+| [`mdxcn`](https://www.mdxcn.dev/agents) | Present audit milestones or measured results with a documentation component suited to the target renderer. | Editable MDX figure or plain-Markdown equivalent with figures traceable to the report |
 
 ### Personal skills repository
 

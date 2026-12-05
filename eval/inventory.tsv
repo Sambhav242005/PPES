@@ -1,0 +1,19 @@
+path	baseline_bytes	kind
+.github/commit-template.txt	215	template
+.github/pull_request_template.md	1645	template
+AGENTS.md	3489	instructions
+README.md	1336	standard/reference
+docs/AGENT_EXECUTION_STANDARD.md	7355	standard/reference
+docs/AI_EVALUATION_STANDARD.md	3084	standard/reference
+docs/ARCHITECTURE_STANDARD.md	5411	standard/reference
+docs/CI_CD.md	5254	standard/reference
+docs/CODING.md	6916	standard/reference
+docs/COLLABORATION_STANDARD.md	6698	standard/reference
+docs/GIT.md	4683	standard/reference
+docs/PERFORMANCE_STANDARD.md	413	standard/reference
+docs/PROJECT_LAYOUT.md	7071	standard/reference
+docs/PROJECT_STANDARD.md	7418	standard/reference
+docs/RELEASE_STANDARD.md	1268	standard/reference
+docs/SECURITY_STANDARD.md	461	standard/reference
+docs/SKILL_MAP.md	8206	skill index
+docs/TESTING.md	6206	standard/reference
