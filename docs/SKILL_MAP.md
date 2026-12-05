@@ -31,6 +31,8 @@ Use this map to choose the smallest set of workflows and references needed for a
 | [`agent-browser`](https://www.skills.sh/vercel-labs/agent-browser/agent-browser) | Exercise an authorized browser workflow for UI smoke testing or reproduce an interaction issue. | Observed results with screenshots or accessibility snapshots when useful |
 | [`triage`](https://www.skills.sh/mattpocock/skills/triage) | Assess issue reports, identify missing information, and determine readiness for implementation. | Reproduction status, priority, and issue brief or next action |
 | [`domain-modeling`](https://www.skills.sh/mattpocock/skills/domain-modeling) | Refine domain terminology, boundaries, and rules. Pair with `grill-with-docs` when useful. | Agreed vocabulary, edge cases, and decisions recorded in a glossary or ADRs |
+| [`code-review`](https://www.skills.sh/mattpocock/skills/code-review) | Review a diff from a specified Git ref against both repository standards and the originating spec. | Findings with file locations and the affected standard or requirement |
+| [`wizard`](https://www.skills.sh/mattpocock/skills/wizard) | Build an interactive script for setup or a migration that requires human actions and confirmations. | A staged script with progress, explicit confirmation points, and a completion summary that omits secret values |
 
 ### Personal skills repository
 
