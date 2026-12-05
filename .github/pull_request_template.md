@@ -1,16 +1,70 @@
 ## Summary
 
-## Why
+Describe the change in concise terms.
+
+## Related requirements
+
+- Issue:
+- Feature ID:
+- Decision ID, if applicable:
+
+## Change type
+
+- Feature
+- Bug fix
+- Refactor
+- Performance improvement
+- Security improvement
+- Documentation
+- Research
+- Infrastructure
+
+## Implementation
+
+Describe significant implementation and architectural changes.
+
+## Acceptance criteria
+
+- Required behavior is implemented.
+- Expected failure conditions are handled.
 
 ## Verification
 
-| Command or manual check | Result |
-| --- | --- |
+| Test or check      | Result | Evidence |
+| ------------------ | ------ | -------- |
+| Static checks      |     |       |
+| Unit tests         |     |       |
+| Integration tests  |     |       |
+| End-to-end tests   |     |       |
+| Security checks    |     |       |
+| Performance checks |     |       |
 
-## Related issue, screenshots, or rollout details
+Mark non-applicable checks as N/A and explain why.
 
-## Review checklist
+## Visual or runtime evidence
 
-- [ ] I reviewed the diff and kept it within scope.
-- [ ] I recorded applicable checks and explained anything skipped.
-- [ ] I updated affected docs and called out compatibility or migration impacts where applicable.
+Attach relevant screenshots, videos, logs, test reports or benchmark results.
+
+## Risks and limitations
+
+Document known risks, unresolved limitations and potential regressions.
+
+## Breaking changes
+
+Describe compatibility changes and migration requirements, or state None.
+
+## Rollback
+
+Explain how to revert or disable this change when applicable.
+
+## Final checklist
+
+- [ ] The change is limited to its intended scope.
+- [ ] Architecture boundaries are respected.
+- [ ] No unnecessary dependencies or comments were introduced.
+- [ ] Relevant regression tests were added.
+- [ ] Required CI checks pass.
+- [ ] Affected workflows were verified.
+- [ ] Documentation reflects actual behavior.
+- [ ] No secrets or sensitive data are included.
+- [ ] Known limitations are disclosed.

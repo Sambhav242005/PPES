@@ -1,10 +1,23 @@
-# PPES
+# Personal Project Engineering Standard
 
-Personal Project Engineering Standard for projects built by humans and coding agents.
+PPES v0.2 draft for humans and coding agents. The standards apply across stacks. Complexity and coverage targets, tools, and approval policies are proposed defaults to review when adopting PPES.
 
-Start with [AGENTS.md](AGENTS.md) when working in this repository. Use the [project layout](docs/PROJECT_LAYOUT.md) to adopt PPES in another repository.
+Start with [project initialization](docs/PROJECT_STANDARD.md), [collaboration](docs/COLLABORATION_STANDARD.md), and the [reference layout](docs/PROJECT_LAYOUT.md). Keep README.md and AGENTS.md in the root and project documentation under docs/.
 
-- [Coding standard](docs/CODING.md)
-- [Testing standard](docs/TESTING.md)
-- [CI/CD standard](docs/CI_CD.md)
-- [Git and GitHub standard](docs/GIT.md)
+## Standards
+
+- [Architecture](docs/ARCHITECTURE_STANDARD.md)
+- [Coding](docs/CODING.md)
+- [Git and GitHub](docs/GIT.md)
+- [Testing](docs/TESTING.md)
+- [CI/CD](docs/CI_CD.md)
+- [Release](docs/RELEASE_STANDARD.md)
+- [AI evaluation and research](docs/AI_EVALUATION_STANDARD.md)
+- [Agent execution and mistake prevention](docs/AGENT_EXECUTION_STANDARD.md)
+
+- [Security](docs/SECURITY_STANDARD.md)
+- [Performance](docs/PERFORMANCE_STANDARD.md)
+
+## Adoption
+
+Copy the applicable standards and GitHub templates. Define acceptance criteria, choose stack-specific commands, and connect those commands to local checks and CI. The reference layout lists optional components for larger projects. The project generator is a future proposal.

@@ -1,5 +1,7 @@
 # type(scope): imperative summary
 #
-# Explain why this change is needed when the subject is insufficient.
-# Record breaking changes or migration steps when applicable.
-# Refs: #issue
+# What changed?
+# Why was it changed?
+# Verification and evidence
+# References: issue, feature ID, or decision ID
+# BREAKING CHANGE: describe impact and migration when applicable
