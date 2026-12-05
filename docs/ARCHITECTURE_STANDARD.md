@@ -1,5 +1,7 @@
 # Architecture standard
 
+See [production engineering patterns](ENGINEERING_PATTERNS.md) for concrete application of invariants, module boundaries, safe retries, and end-to-end tracer bullets.
+
 ## **4. Architecture engineering standard**
 
 ### **4.1 Deterministic core, intelligent edges**

@@ -1,5 +1,7 @@
 # Collaboration standard
 
+Use agents to clarify intent, compare options, and draft testable criteria. Bring unresolved choices that materially affect scope or user experience to the product owner. Record the agreed outcome and verification evidence in the [feature brief](PRODUCT_STANDARD.md#feature-brief).
+
 ## **2. How you and I should discuss projects**
 
 From our previous conversations, particularly around KVLoom, GraphSync and your offline voice agent, you generally want to understand whether an idea is fundamentally viable before committing to its implementation.

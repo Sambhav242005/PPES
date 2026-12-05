@@ -1,5 +1,7 @@
 # Testing standard
 
+Trace checks to the [feature brief](PRODUCT_STANDARD.md#feature-brief). See [production engineering patterns](ENGINEERING_PATTERNS.md) for examples of invariant, golden, property-based, and failure-path testing.
+
 This is one of the most important additions. We should not decide what to test after an agent finishes writing code.
 
 **The testing requirements should be defined alongside the feature requirements, before implementation starts.**

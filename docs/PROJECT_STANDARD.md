@@ -1,5 +1,7 @@
 # Project standard
 
+The product owner sets the intended outcome, material trade-offs, and evidence required to ship. Use the [product brief](PRODUCT_STANDARD.md#feature-brief) to capture those decisions before delegating implementation. Use [production engineering patterns](ENGINEERING_PATTERNS.md) to turn failure cases into checks.
+
 ## **1. Your engineering philosophy**
 
 These should be the fundamental principles behind your projects.

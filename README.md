@@ -8,7 +8,9 @@ Start an agent task with [AGENTS.md](AGENTS.md) and use the [skill map](docs/SKI
 
 ## Standards
 
+- [Product discovery and delivery](docs/PRODUCT_STANDARD.md)
 - [Architecture](docs/ARCHITECTURE_STANDARD.md)
+- [Production engineering patterns](docs/ENGINEERING_PATTERNS.md)
 - [Coding](docs/CODING.md)
 - [Git and GitHub](docs/GIT.md)
 - [Testing](docs/TESTING.md)
