@@ -33,6 +33,20 @@ Use this map to choose the smallest set of workflows and references needed for a
 | [`domain-modeling`](https://www.skills.sh/mattpocock/skills/domain-modeling) | Refine domain terminology, boundaries, and rules. Pair with `grill-with-docs` when useful. | Agreed vocabulary, edge cases, and decisions recorded in a glossary or ADRs |
 | [`code-review`](https://www.skills.sh/mattpocock/skills/code-review) | Review a diff from a specified Git ref against both repository standards and the originating spec. | Findings with file locations and the affected standard or requirement |
 | [`wizard`](https://www.skills.sh/mattpocock/skills/wizard) | Build an interactive script for setup or a migration that requires human actions and confirmations. | A staged script with progress, explicit confirmation points, and a completion summary that omits secret values |
+| [`wait-what`](https://www.skills.sh/mattpocock/skills/wait-what) | Restate an explanation when the user loses the thread. Supply the immediate context and use the project's glossary terms. | Short explanation of where the work stands and what follows |
+
+### Matt Pocock’s AI Engineer Workshop 2026
+
+[Workshop skill collection](https://www.skills.sh/mattpocock/ai-engineer-workshop-2026-project)
+
+| Skill | Use when | Expected output |
+| --- | --- | --- |
+| [`write-a-prd`](https://www.skills.sh/mattpocock/ai-engineer-workshop-2026-project/write-a-prd) | Turn a problem, user needs, and design decisions into a product requirements document. | PRD with scope, user stories, and implementation or testing decisions |
+| [`prd-to-issues`](https://www.skills.sh/mattpocock/ai-engineer-workshop-2026-project/prd-to-issues) | Split an existing PRD into independently actionable vertical slices. | Local issue drafts with acceptance criteria and dependencies |
+| [`improve-codebase-architecture`](https://www.skills.sh/mattpocock/ai-engineer-workshop-2026-project/improve-codebase-architecture) | Investigate coupling, shallow interfaces, and hard-to-test module boundaries. | Refactor proposals tied to concrete friction and boundary tests |
+| [`grill-me`](https://www.skills.sh/mattpocock/ai-engineer-workshop-2026-project/grill-me) | Stress-test a plan one question at a time, resolving dependent decisions in order. Use this workshop variant or the personal wrapper below. | Agreed decisions and unresolved questions |
+| [`tdd`](https://www.skills.sh/mattpocock/ai-engineer-workshop-2026-project/tdd) | Develop behavior in short test-and-implementation cycles through public interfaces. | Behavioral tests and results showing the targeted behavior now passes |
+| [`better-sqlite3-rebuild`](https://www.skills.sh/mattpocock/ai-engineer-workshop-2026-project/better-sqlite3-rebuild) | Troubleshoot a native module load error caused by a Node.js ABI mismatch in a project using `better-sqlite3`. | Confirmed runtime mismatch, rebuild result, and successful retry of the failing command |
 
 ### Personal skills repository
 
