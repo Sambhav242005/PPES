@@ -23,16 +23,31 @@ Use this map to choose the smallest set of workflows and references needed for a
 | --- | --- | --- |
 | [Cloudflare `security-audit`](https://github.com/cloudflare/security-audit-skill/blob/main/skills/security-audit/SKILL.md) | Review authorized source code or configuration for defensive security issues. Use the source-review guidance for authentication, authorization, trust boundaries, secrets, and unsafe defaults. | Prioritized findings with source locations, impact, remediation, and defensive verification |
 | [`diagram-design`](https://github.com/cathrynlavery/diagram-design) | Create a reviewable architecture, data-flow, sequence, or state diagram when the relationships matter. Use the installed variant that matches the requested output. | Diagram source or rendered artifact checked against the current architecture, contracts, and behavior |
+| [`babysit-pr`](https://www.skills.sh/openai/codex/babysit-pr) | When asked to monitor an open PR, follow review feedback, CI, and mergeability until the PR closes, merges, or needs user input. Apply fixes and retries within the requested scope. | Final PR state or blocker, with relevant check results and pending review items |
 
 ### Personal skills repository
 
-Use [Sambhav242005/skills](https://github.com/Sambhav242005/skills) for the personal skills below. The two references above link to their upstream repositories.
+Use [Sambhav242005/skills](https://github.com/Sambhav242005/skills) for the personal skills below. The references above link to their upstream repositories.
 
 | Skill | Use when |
 | --- | --- |
 | [`premium-app-ux`](https://github.com/Sambhav242005/skills/blob/master/premium-app-ux/SKILL.md) | Review or improve an existing app's end-to-end experience, including interaction states and error recovery. |
 | [`routing-harness`](https://github.com/Sambhav242005/skills/blob/master/routing-harness/SKILL.md) | Coordinate agent work with verification and usage reporting when the user explicitly invokes or requests it. |
 | [`skillshare`](https://github.com/Sambhav242005/skills/blob/master/skillshare/SKILL.md) | Manage or sync skills and related configuration across tools when requested. |
+| [`find-skills`](https://github.com/Sambhav242005/skills/blob/master/find-skills/SKILL.md) | Discover an installable skill for a requested capability and check its source and fit before installation. |
+| [`grill-me`](https://github.com/Sambhav242005/skills/blob/master/grill-me/SKILL.md) | Explicitly invoke a structured interview to stress-test a plan. Calls `grilling`. |
+| [`grill-with-docs`](https://github.com/Sambhav242005/skills/blob/master/grill-with-docs/SKILL.md) | Stress-test a design while recording decisions and glossary terms. Calls `grilling` and `domain-modeling`. |
+| [`grilling`](https://github.com/Sambhav242005/skills/blob/master/grilling/SKILL.md) | Work through dependent design decisions in rounds until the plan is clear. |
+| [`handoff`](https://github.com/Sambhav242005/skills/blob/master/handoff/SKILL.md) | On explicit request, prepare a continuation note with current state, evidence, open issues, and suggested skills. |
+| [`harness-engineering`](https://github.com/Sambhav242005/skills/blob/master/harness-engineering/SKILL.md) | Design agent execution boundaries, evaluation loops, durable logs, rollback, and approval points. |
+| [`impeccable`](https://github.com/Sambhav242005/skills/blob/master/impeccable/SKILL.md) | Design or refine a frontend interface, including visual hierarchy, accessibility, and responsive behavior. |
+| [`implement-spec`](https://github.com/Sambhav242005/skills/blob/master/implement-spec/SKILL.md) | On explicit request, implement an existing spec and its tickets on an integration branch. |
+| [`literature_search_arxiv`](https://github.com/Sambhav242005/skills/blob/master/literature_search_arxiv/SKILL.md) | Use `literature-search-arxiv` to find and retrieve arXiv papers for research and prior-art review. |
+| [`loop-me`](https://github.com/Sambhav242005/skills/blob/master/loop-me/SKILL.md) | On explicit request, interview the user to define a recurring workflow and produce its workflow spec. |
+| [`mcp-builder`](https://github.com/Sambhav242005/skills/blob/master/mcp-builder/SKILL.md) | Design and implement MCP servers with well-scoped tools and clear interfaces. |
+| [`memory-systems`](https://github.com/Sambhav242005/skills/blob/master/memory-systems/SKILL.md) | Design persistent agent memory and evaluate retention, retrieval, and consolidation. |
+| [`migrate-to-shoehorn`](https://github.com/Sambhav242005/skills/blob/master/migrate-to-shoehorn/SKILL.md) | Migrate TypeScript test fixtures from type assertions to typed partial fixtures using Shoehorn. |
+| [`multi-agent-patterns`](https://github.com/Sambhav242005/skills/blob/master/multi-agent-patterns/SKILL.md) | Evaluate whether multiple agents are justified and design coordination, context isolation, and handoffs. |
 
 ## Using or adding skills
 
