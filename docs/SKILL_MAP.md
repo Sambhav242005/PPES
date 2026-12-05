@@ -17,6 +17,23 @@ Use this map to choose the smallest set of workflows and references needed for a
 | Investigate latency, cost, or memory | Measure the same workload under comparable conditions. See [Performance](PERFORMANCE_STANDARD.md). | Baseline, changed measurement, hardware, workload, and commands |
 | Prevent a recurring agent mistake or scale execution | Identify the root cause, check for copies, add a guard, and verify it before scaling. See [Agent execution](AGENT_EXECUTION_STANDARD.md). | Root cause, prevention mechanism, and proof it catches recurrence |
 
+## Skill references
+
+| Skill | Use when | Expected evidence |
+| --- | --- | --- |
+| [Cloudflare `security-audit`](https://github.com/cloudflare/security-audit-skill/blob/main/skills/security-audit/SKILL.md) | Review authorized source code or configuration for defensive security issues. Use the source-review guidance for authentication, authorization, trust boundaries, secrets, and unsafe defaults. | Prioritized findings with source locations, impact, remediation, and defensive verification |
+| [`diagram-design`](https://github.com/cathrynlavery/diagram-design) | Create a reviewable architecture, data-flow, sequence, or state diagram when the relationships matter. Use the installed variant that matches the requested output. | Diagram source or rendered artifact checked against the current architecture, contracts, and behavior |
+
+### Personal skills repository
+
+Use [Sambhav242005/skills](https://github.com/Sambhav242005/skills) for the personal skills below. The two references above link to their upstream repositories.
+
+| Skill | Use when |
+| --- | --- |
+| [`premium-app-ux`](https://github.com/Sambhav242005/skills/blob/master/premium-app-ux/SKILL.md) | Review or improve an existing app's end-to-end experience, including interaction states and error recovery. |
+| [`routing-harness`](https://github.com/Sambhav242005/skills/blob/master/routing-harness/SKILL.md) | Coordinate agent work with verification and usage reporting when the user explicitly invokes or requests it. |
+| [`skillshare`](https://github.com/Sambhav242005/skills/blob/master/skillshare/SKILL.md) | Manage or sync skills and related configuration across tools when requested. |
+
 ## Using or adding skills
 
 1. Start with the primary workflow for the requested outcome. Add another only when the change crosses its boundary.
