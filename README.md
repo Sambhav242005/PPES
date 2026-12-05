@@ -12,6 +12,7 @@ Start an agent task with [AGENTS.md](AGENTS.md) and use the [skill map](docs/SKI
 - [Coding](docs/CODING.md)
 - [Git and GitHub](docs/GIT.md)
 - [Testing](docs/TESTING.md)
+- [UI design](docs/UI.md)
 - [CI/CD](docs/CI_CD.md)
 - [Release](docs/RELEASE_STANDARD.md)
 - [AI evaluation and research](docs/AI_EVALUATION_STANDARD.md)
