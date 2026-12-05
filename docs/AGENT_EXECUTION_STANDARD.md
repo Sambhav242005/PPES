@@ -143,3 +143,12 @@ When a mistake occurs, we should capture the root cause and decide how to preven
 | Agent claims tests passed without running them | Machine-generated verification artifacts |
 
 `MISTAKES.md` should record what happened, why it happened, what changed and how recurrence is prevented.
+
+## Applying the workflow
+
+- When fixing a workaround, search for copies across the repository. Correct relevant copies and add a guard where the pattern can recur.
+- Give agents a repeatable command that exercises the real workflow against its feature-map criteria and captures the appropriate evidence, such as a screenshot, test report, or runtime log.
+- Name folders for their runtime or responsibility and enforce the corresponding import boundaries in CI.
+- Review a sample of recent single-agent PRs for recurring defects and reproducible verification before increasing agent concurrency.
+
+These practices were cross-checked against [Navya’s slide summary](https://x.com/navyapper/status/2128900581444186241) of [Lauren’s talk](https://youtu.be/O_zcc6Xl12g).
