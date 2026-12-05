@@ -2,8 +2,20 @@ name: Verify
 on:
   pull_request:
     types: [opened, synchronize, reopened, edited]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/verify.yml'
+      - '!**/*.md'
+      - '!**/*.mdx'
   push:
     branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/verify.yml'
+      - '!**/*.md'
+      - '!**/*.mdx'
 permissions:
   contents: read
 jobs:

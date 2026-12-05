@@ -27,28 +27,53 @@ Not every check should run on every change. We should balance verification quali
 | Deployment          | —        | —        | Staging  | Production | —         |
 | Smoke testing       | —        | Preview  | ✓        | ✓          | ✓         |
 
-Selected means the check runs when relevant code or dependencies change.
+This matrix applies after path selection. Selected means the check runs when relevant code or dependencies change.
 
-### 9.2 Change-aware CI
+### 9.2 Route CI by changed paths
 
-For example:
+Give each component a workflow that runs its own checks. Use an explicit `paths` allowlist for the component and the shared inputs that can affect it. Put Markdown exclusions after the includes so `.md` and `.mdx` edits alone skip these workflows.
 
-### Change-aware check selection
-
-| Changed area | Example checks |
+| Changed paths | Workflows to run |
 | --- | --- |
-| Docs | Links, runnable examples where applicable |
-| Backend | Lint, types, architecture, unit, integration, contracts and build |
-| Frontend | Lint, types, unit, build and affected browser workflows |
-| AI or model | Evals, compatibility and resource benchmarks |
-| Database | Migration, integration and recovery |
-| Infrastructure | Configuration validation, build and staging smoke checks |
+| Only Markdown or MDX anywhere in the repo | Skip component verification and deployment |
+| `frontend/**` | Frontend lint, types, tests, and build |
+| `backend/**` | Backend lint, types, tests, and build |
+| `models/**` | Model checks and relevant evaluations |
+| `migrations/**` | Migration and recovery checks, plus affected service checks |
+| `infra/**` | Infrastructure validation and relevant smoke checks |
+| Shared code, contracts, lockfiles, or build configuration | Every component that consumes the changed input |
+| A component workflow or its dedicated scripts | Verify the affected workflow |
 
-Run applicable secret checks and preserve a required aggregate status even when individual jobs skip. Deployments use trusted branches or release refs. PR jobs never deploy and preview smoke checks apply only where an authorized preview already exists.
+These paths are examples for adopting projects. Match the actual repository layout and dependencies. A change spanning two components runs both workflows. Mixing Markdown with an affected code file still runs the relevant workflow. GitHub evaluates the cumulative PR diff or the push diff. A Markdown-only commit added to a PR that already changes code can therefore still trigger the component workflow.
 
-Documentation-only PRs should skip unnecessary builds and deployment, consistent with the CI approach you previously wanted for your Major Project.
+#### Frontend workflow example
 
-However, changes to executable documentation examples, dependency configuration, contracts or shared CI scripts may require broader checks. When impact cannot be determined confidently, run the full verification suite.
+```yaml
+on:
+  pull_request:
+    paths:
+      - 'frontend/**'
+      - 'shared/ui/**'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/frontend.yml'
+      - '!**/*.md'
+      - '!**/*.mdx'
+  push:
+    branches: [main]
+    paths:
+      - 'frontend/**'
+      - 'shared/ui/**'
+      - 'pnpm-lock.yaml'
+      - '.github/workflows/frontend.yml'
+      - '!**/*.md'
+      - '!**/*.mdx'
+```
+
+Keep skipped path-filtered workflows out of required status checks. Where branch protection requires a check, use an always-triggered lightweight gate that succeeds for documentation-only changes and verifies the outcome of applicable jobs on code changes. Deployments use trusted branches or release refs. PR jobs never deploy.
+
+PPES currently has one verification workflow for its Python scripts and tests. It runs on changes under `scripts/`, `tests/`, or to [its workflow definition](../.github/workflows/verify.yml), with the Markdown and MDX exclusions above.
+
+See [GitHub Actions path-filter syntax](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onpushpull_requestpull_request_targetpathspaths-ignore).
 
 ### 9.3 Standard command interface
 
