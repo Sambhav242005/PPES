@@ -1,0 +1,25 @@
+# PPES skill map
+
+Use this map to choose the smallest set of workflows and references needed for a task. The entries describe reusable procedures. They can be followed manually or implemented as agent skills when a project has a repeatable workflow worth packaging.
+
+## Choose a workflow
+
+| Task or trigger | Workflow and reference | Expected evidence |
+| --- | --- | --- |
+| Explore an idea or start a project | Define the problem and constraints, compare alternatives, and test the hardest assumption. See [Collaboration](COLLABORATION_STANDARD.md), [Project standard](PROJECT_STANDARD.md), and [Layout](PROJECT_LAYOUT.md). | Problem statement, feasibility evidence, decision, and initial acceptance criteria |
+| Change interfaces, data flow, or module ownership | Map boundaries, check dependents, and specify invariants. See [Architecture](ARCHITECTURE_STANDARD.md). | Updated contracts or decision record and an enforceable boundary check where applicable |
+| Implement or fix behavior | Read neighboring code, make the scoped change, and verify through the affected entry point. See [Coding](CODING.md) and [Testing](TESTING.md). | Focused diff, test results, and a regression test when warranted |
+| Design or improve verification | Map acceptance criteria to appropriate tests and select negative and boundary cases. See [Testing](TESTING.md). | Feature-to-test mapping, commands, and results |
+| Review a diff or prepare a PR | Check compatibility, scope, risk, and verification evidence. See [Git](GIT.md) and the [PR template](../.github/pull_request_template.md). | Actionable findings or a PR with test evidence and known limitations |
+| Change CI or release behavior | Check triggers, permissions, required checks, smoke tests, and recovery. See [CI/CD](CI_CD.md) and [Release](RELEASE_STANDARD.md). | Expected event outcomes, verification results, and recovery steps when applicable |
+| Change authentication, permissions, or data handling | Review trust boundaries, access checks, and sensitive-data handling. See [Security](SECURITY_STANDARD.md). | Verified allowed and denied behavior plus any required review |
+| Evaluate an AI or retrieval change | Fix the dataset, baseline, configuration, and evaluation method before comparing. See [AI evaluation](AI_EVALUATION_STANDARD.md). | Reproducible configuration, metric deltas, and limitations |
+| Investigate latency, cost, or memory | Measure the same workload under comparable conditions. See [Performance](PERFORMANCE_STANDARD.md). | Baseline, changed measurement, hardware, workload, and commands |
+| Prevent a recurring agent mistake or scale execution | Identify the root cause, check for copies, add a guard, and verify it before scaling. See [Agent execution](AGENT_EXECUTION_STANDARD.md). | Root cause, prevention mechanism, and proof it catches recurrence |
+
+## Using or adding skills
+
+1. Start with the primary workflow for the requested outcome. Add another only when the change crosses its boundary.
+2. Use an installed skill if its actual trigger, permissions, and output fit. Otherwise follow the linked PPES procedure directly.
+3. When packaging a project skill, record its invocation, inputs, prerequisites, verification command, expected output, and failure handling. Keep the detailed procedure with the skill and link it here.
+4. Update the map when a workflow or file moves. Keep repository-wide rules in [AGENTS.md](../AGENTS.md) and enforcement in the repository's tools.
