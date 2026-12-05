@@ -1,0 +1,5 @@
+# type(scope): imperative summary
+#
+# Explain why this change is needed when the subject is insufficient.
+# Record breaking changes or migration steps when applicable.
+# Refs: #issue
