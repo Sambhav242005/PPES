@@ -64,11 +64,23 @@ An agent must distinguish between implementing a feature, testing a feature and 
 
 Screenshots, videos, logs and test reports are supporting evidence, not substitutes for correctness.
 
-## **10. Multi-agent software factory standard**
+## 10. Choosing an enforcement technique
 
-This is particularly relevant to your GraphSync project.
+Start with a specific failure and the observation that would reveal it. Choose the least costly check that exercises the relevant boundary. For each automated check, keep a passing example, demonstrate a failure it detects, and give contributors the command CI uses.
 
-Your original idea of a collective knowledge graph can be extended into a system that also maintains collective engineering safeguards.
+| Where the failure occurs | Technique and evidence |
+| --- | --- |
+| Code structure | Represent lifecycle states as distinct types. Validate external values at construction, using refinement types where supported. Put transitions behind a small module interface. For an API migration, use a syntax-tree codemod, check remaining callers and remove the old entry point once compatibility permits. |
+| Static analysis | Use formatters for layout, type checking for interfaces, and custom lint rules for forbidden imports. Verify a boundary rule with one allowed and one forbidden import. Check unused-export reports against dynamic and public callers before deletion. |
+| Observable behavior | Exercise user workflows through integration and end-to-end tests. Use reviewed snapshots for stable output, contract tests for consumers, and differential tests when replacing an implementation. Generate inputs with property tests or fuzzers. For stateful APIs, compare operation sequences with a reference model. Use mutation testing to see whether the suite detects a deliberate behavior change. |
+| Critical properties | For competing writers, specify that at most one writer owns a file. Explore interleavings in a bounded TLA+ model, record assumptions and bounds, and replay a counterexample against the implementation. Other options include SMT solvers such as Z3 for constraints, Lean or Coq for proofs, and executable preconditions and postconditions for checking individual calls. |
+| Runtime behavior | Assert invariants at the write boundary. Control time, randomness and scheduling in deterministic simulations and retain a seed or event trace to replay failures. During a canary release, trace the affected operation and define when to disable the feature flag. |
+| Feedback speed | Run the smallest relevant check locally and in CI. Pin dependencies and isolate external inputs for reproducible builds. For path-aware CI, test the selection itself with frontend-only, shared-contract, docs-only and mixed diffs. See [CI/CD](CI_CD.md) for expected outcomes. |
+| Agent judgment | Evaluate a proposed rule, prompt or skill on the same held-out tasks with and without it. Fix the model, tools and budget. Record verified successes, retries and total tokens across all attempts. Report success rate alongside cost per success, and inspect cases where the instruction made the outcome worse. See [AI evaluation](AI_EVALUATION_STANDARD.md). |
+
+### Coordinating agents in GraphSync
+
+For file ownership, send two competing acquisitions through the real storage interface and verify that exactly one succeeds. Attempt a write from each agent and verify that only the owner can change the file. For context retrieval, compare the candidate retriever with the current one on identical tasks and check whether each result contains the evidence needed to finish.
 
 | Component            | Responsibility                                                  |
 | -------------------- | --------------------------------------------------------------- |
